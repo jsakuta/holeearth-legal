@@ -10,8 +10,8 @@ import pathlib
 ROOT = pathlib.Path(__file__).parent
 APP = 'Hole Earth'
 UPDATED = {'ja': '2026年12月27日', 'en': 'December 27, 2026'}
-# 「Hole Earth お問い合わせ」の Google フォーム（日英兼用）。決まるまでは空で、リンクは # になる
-FORM = ''
+# 「Hole Earth お問い合わせ」の Google フォーム（日英兼用。2026-12-27 に CITYFALL のフォームを複製して作った）
+FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScIg_3A3HuwX0oC3HYY9Hs-oH8bblEGAo0xk6zFM8e-yOhE8w/viewform'
 
 PAGES = {
     'ja': [
