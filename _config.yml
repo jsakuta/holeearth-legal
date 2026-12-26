@@ -1,0 +1,5 @@
+exclude:
+  - AGENTS.md
+  - build.py
+  - ja_wbr.py
+  - src
